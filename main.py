@@ -31,7 +31,7 @@ def mask_ip():
         parts = log.split()
         new_parts = []
         for p in parts:
-            if '.' in p:  # giả định đây là IP
+            if '.' in p: 
                 ip_parts = p.split('.')
                 if len(ip_parts) == 4:
                     p = '.'.join(ip_parts[:2] + ['*', '*'])
